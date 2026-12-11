@@ -1,3 +1,4 @@
+* 2026-12-11 - AB#291: Remove dependency from solo job.
 * 2026-12-11 - AB#291: Creating Database from workflow dispatch.
 * 2026-12-11 - Add project files.
 * 2026-12-11 - Add .gitattributes, .gitignore, README.md, and LICENSE.txt.

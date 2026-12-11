@@ -24,7 +24,6 @@ jobs:
     permissions:
       id-token: write
       contents: read
-    needs: test
     steps:
 
     - name: Checkout repository

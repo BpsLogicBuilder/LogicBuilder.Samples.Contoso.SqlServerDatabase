@@ -1,3 +1,5 @@
+* 2026-12-11 - AB#291: Fix bicep errors.
+* 2026-12-11 - AB#291: Change folder case.
 * 2026-12-11 - AB#291: Fix subscription identifier.
 * 2026-12-11 - AB#291: Fix bicep parameter.
 * 2026-12-11 - AB#291: push trigger.

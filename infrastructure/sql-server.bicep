@@ -12,7 +12,7 @@ resource sqlServer 'Microsoft.Sql/servers@2023-08-01-preview' = {
   location: location
   properties: {
     administratorLogin: administratorLogin
-    administratorLoginPassword: administratorLoginPassword
+    administratorLoginPassword: sqlAdminPassword
     version: '12.0'
     publicNetworkAccess: 'Enabled'
     administrators: {

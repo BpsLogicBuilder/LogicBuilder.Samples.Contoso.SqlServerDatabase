@@ -52,7 +52,7 @@ jobs:
       env:
         RESOURCE_GROUP: ${{ secrets.AZURE_RG_CONTOSO }}
       run: |
-        RUNNER_IP=$(curl -4 -s -f https://ipify.org)
+        RUNNER_IP=$(curl -4 -s -f https://api.ipify.org)
         echo "RUNNER_IP=$RUNNER_IP" >> $GITHUB_ENV
         az sql server firewall-rule create \
           --resource-group ${{ env.RESOURCE_GROUP}} \

@@ -1,7 +1,7 @@
 <Solution>
   <Folder Name="/infra/">
-    <File Path="Infrastructure/BicepCLI_Steps.txt" />
-    <File Path="Infrastructure/sql-server.bicep" />
+    <File Path="infrastructure/BicepCLI_Steps.txt" />
+    <File Path="infrastructure/sql-server.bicep" />
   </Folder>
   <Folder Name="/src/">
     <Project Path="Contoso.BSL.AutoMapperProfiles/Contoso.BSL.AutoMapperProfiles.csproj" />

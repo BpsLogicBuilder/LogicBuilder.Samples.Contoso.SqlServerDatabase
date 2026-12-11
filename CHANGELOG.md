@@ -1,3 +1,4 @@
+* 2026-12-11 - AB#291: Fix subscription identifier.
 * 2026-12-11 - AB#291: Fix bicep parameter.
 * 2026-12-11 - AB#291: push trigger.
 * 2026-12-11 - AB#291: Remove dependency from solo job.

@@ -16,7 +16,7 @@ env:
 
 jobs:
   deploy-database:
-    name: Deploy API Service
+    name: Deploy Database
     runs-on: ubuntu-latest
     if: github.repository_owner == 'BpsLogicBuilder'
     permissions:
@@ -42,7 +42,7 @@ jobs:
         ARM_DEPLOYER_NAME: ${{ secrets.ARM_DEPLOYER_NAME }}
         ARM_DEPLOYER_OBJECT_ID: ${{ secrets.ARM_DEPLOYER_OBJECT_ID }}
       with:
-        subscriptionId: ${{ secrets.AZURE_SUBSCRIPTION }}
+        subscriptionId: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
         resourceGroupName: ${{ env.RESOURCE_GROUP}}
         parameters: sqlAdminPassword=${{ env.SQL_ADMIN_PASSOWRD }} armDeployerLoginName=${{ env.ARM_DEPLOYER_NAME }} armDeployerObjectId=${{ env.ARM_DEPLOYER_OBJECT_ID}}
         template: ./infrastructure/sql-server.bicep

@@ -3,7 +3,7 @@ param sqlServerName string = 'sqlserver-${uniqueString(resourceGroup().id)}'
 param databaseName string = 'contosoDb'
 param administratorLogin string = 'sqladmin'
 @secure()
-param administratorLoginPassword string
+param sqlAdminPassword string
 param armDeployerLoginName string
 param armDeployerObjectId string
 

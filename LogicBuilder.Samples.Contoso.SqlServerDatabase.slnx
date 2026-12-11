@@ -12,5 +12,10 @@
     <Project Path="Contoso.Stores/Contoso.Stores.csproj" />
     <Project Path="LogicBuilder.Samples.Contoso.SqlServerDatabase/LogicBuilder.Samples.Contoso.SqlServerDatabase.csproj" />
   </Folder>
-  <Folder Name="/_Solution Items/" />
+  <Folder Name="/_Solution Items/">
+    <File Path=".github/workflows/cd.yml" />
+    <File Path=".github/workflows/check-for-ab-number.yml" />
+    <File Path="CHANGELOG.md" />
+    <File Path="README.md" />
+  </Folder>
 </Solution>

@@ -4,8 +4,8 @@ param databaseName string = 'contosoDb'
 param administratorLogin string = 'sqladmin'
 @secure()
 param administratorLoginPassword string
-param entraAdminLoginName string
-param entraAdminObjectId string
+param armDeployerLoginName string
+param armDeployerObjectId string
 
 resource sqlServer 'Microsoft.Sql/servers@2023-08-01-preview' = {
   name: sqlServerName
@@ -18,8 +18,8 @@ resource sqlServer 'Microsoft.Sql/servers@2023-08-01-preview' = {
     administrators: {
       administratorType: 'ActiveDirectory'
       principalType: 'Application' // Use 'Application' for Managed Identities & Service Principals
-      login: entraAdminLoginName
-      sid: entraAdminObjectId
+      login: armDeployerLoginName
+      sid: armDeployerObjectId
       tenantId: subscription().tenantId
       azureADOnlyAuthentication: false // Set to true if you want to disable SQL password auth completely
     }

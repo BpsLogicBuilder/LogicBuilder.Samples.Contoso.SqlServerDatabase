@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Contoso.BSL.AutoMapperProfiles\Contoso.BSL.AutoMapperProfiles.csproj" />
+		<ProjectReference Include="..\Contoso.Contexts\Contoso.Contexts.csproj" />
+		<ProjectReference Include="..\Contoso.Domain\Contoso.Domain.csproj" />
+		<ProjectReference Include="..\Contoso.Repositories\Contoso.Repositories.csproj" />
+	</ItemGroup>
+
+</Project>

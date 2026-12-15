@@ -1,3 +1,4 @@
+* 2026-12-15 - AB#291: Use secret for SQL admin passowrd.
 * 2026-12-11 - AB#291: Add migrations.
 * 2026-12-11 - AB#291: Include seeding code.
 * 2026-12-11 - AB#291: Trying again: ipify.org to api.ipify.org.

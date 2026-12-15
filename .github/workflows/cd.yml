@@ -1,13 +1,6 @@
 name: CD
 
-on:
-  workflow_dispatch:
-    inputs:
-      sql_admin_password:
-        type: string
-        description: 'Admin password for the database'
-        required: false
-        default: ''
+on: [workflow_dispatch]
 
 env:
   DOTNET_VERSION: "11.0.x"
@@ -38,7 +31,7 @@ jobs:
       uses: azure/arm-deploy@65ae74fb7aec7c680c88ef456811f353adae4d06
       env:
         RESOURCE_GROUP: ${{ secrets.AZURE_RG_CONTOSO }}
-        SQL_ADMIN_PASSOWRD: ${{ github.event.inputs.sql_admin_password }}
+        SQL_ADMIN_PASSOWRD: ${{ secrets.CONTOSO_SQL_ADMIN_PASSWORD }}
         ARM_DEPLOYER_NAME: ${{ secrets.ARM_DEPLOYER_NAME }}
         ARM_DEPLOYER_OBJECT_ID: ${{ secrets.ARM_DEPLOYER_OBJECT_ID }}
       with:

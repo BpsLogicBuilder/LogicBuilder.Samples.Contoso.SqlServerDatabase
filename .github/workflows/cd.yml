@@ -31,13 +31,13 @@ jobs:
       uses: azure/arm-deploy@65ae74fb7aec7c680c88ef456811f353adae4d06
       env:
         RESOURCE_GROUP: ${{ secrets.AZURE_RG_CONTOSO }}
-        SQL_ADMIN_PASSOWRD: ${{ secrets.CONTOSO_SQL_ADMIN_PASSWORD }}
+        SQL_ADMIN_PASSWORD: ${{ secrets.CONTOSO_SQL_ADMIN_PASSWORD }}
         ARM_DEPLOYER_NAME: ${{ secrets.ARM_DEPLOYER_NAME }}
         ARM_DEPLOYER_OBJECT_ID: ${{ secrets.ARM_DEPLOYER_OBJECT_ID }}
       with:
         subscriptionId: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
         resourceGroupName: ${{ env.RESOURCE_GROUP}}
-        parameters: sqlAdminPassword=${{ env.SQL_ADMIN_PASSOWRD }} armDeployerLoginName=${{ env.ARM_DEPLOYER_NAME }} armDeployerObjectId=${{ env.ARM_DEPLOYER_OBJECT_ID}}
+        parameters: sqlAdminPassword=${{ env.SQL_ADMIN_PASSWORD }} armDeployerLoginName=${{ env.ARM_DEPLOYER_NAME }} armDeployerObjectId=${{ env.ARM_DEPLOYER_OBJECT_ID}}
         template: ./infrastructure/sql-server.bicep
         failOnStdErr: false
 

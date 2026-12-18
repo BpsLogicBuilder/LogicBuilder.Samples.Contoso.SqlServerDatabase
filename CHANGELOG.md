@@ -1,3 +1,4 @@
+* 2026-12-18 - AB#293: Add reusable deployment workflow.
 * 2026-12-15 - AB#291: Fix SQL admin password environment variable typo.
 * 2026-12-15 - AB#291: Use secret for SQL admin passowrd.
 * 2026-12-11 - AB#291: Add migrations.
